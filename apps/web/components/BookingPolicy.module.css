@@ -3,12 +3,36 @@
 }
 
 .policyHeader {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-top: 1rem;
+}
+
+.policyHeaderTitle {
     text-align: start; 
     padding-left: 1rem;
+    margin-top: 0;
+    margin-bottom: 0;
 }
 
 .policyBody {
     padding-left: 1.5rem; 
     margin-top: 0; 
-    font-size: 14px;
+    font-size: 1.1rem;
+    /* clips the content while the row is collapsed */
+    overflow: hidden; 
+    min-height: 0;
+}
+
+.policyBodyWrapper {
+    display: grid;
+    grid-template-rows: 0fr;
+    opacity: 0;
+    transition: grid-template-rows 0.3s ease, opacity 0.3s ease;
+}
+
+.policyBodyWrapper.expanded {
+    grid-template-rows: 1fr;
+    opacity: 1;
 }
