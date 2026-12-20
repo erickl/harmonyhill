@@ -43,7 +43,7 @@ export default function Carousel({ style, images, options }: Deck) {
     }, [emblaApi, updateSlidesInView]);
 
     return (
-        <div className={styles.embla} id="villa-carousel">
+        <div className={styles.embla} style={style} id="villa-carousel">
             {/* 1. Viewport (The "Window") */}
             <div className={styles.emblaViewport} ref={emblaRef}>
                 {/* 2. Container (The long strip of images) */}
@@ -59,7 +59,7 @@ export default function Carousel({ style, images, options }: Deck) {
                         };
 
                         return (
-                            <div className={styles.emblaSlide} key={index} style={style}>
+                            <div className={styles.emblaSlide} key={index}>
                                 {slidesInView.includes(index) ? (
                                     <HHImage 
                                         {...img} 

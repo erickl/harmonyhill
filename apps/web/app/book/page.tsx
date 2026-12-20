@@ -12,11 +12,11 @@ export const metadata = {
 }
 
 const images = [
-    { src: '/images/pool-deck-view.avif',      alt: 'Infinity Pool',             aspectRatio: "16/6" },
-    { src: '/images/bdr-3-villa-1.avif',       alt: 'bed room',                  aspectRatio: "16/6" },
-    { src: '/images/living-room-villa-1.avif', alt: 'spacious living room',      aspectRatio: "16/6" },
-    { src: '/images/villa-1-taking-bath.avif', alt: 'luxurious copper bath tub', aspectRatio: "16/6" },
-    { src: '/images/infinity-pool-view.avif',  alt: 'jungle infinity pool',      aspectRatio: "16/6" },
+    { src: '/images/pool-deck-view.avif',      alt: 'Infinity Pool',             aspectRatio: "16/7" },
+    { src: '/images/bdr-3-villa-1.avif',       alt: 'bed room',                  aspectRatio: "16/7" },
+    { src: '/images/living-room-villa-1.avif', alt: 'spacious living room',      aspectRatio: "16/7" },
+    { src: '/images/villa-1-taking-bath.avif', alt: 'luxurious copper bath tub', aspectRatio: "16/7" },
+    { src: '/images/infinity-pool-view.avif',  alt: 'jungle infinity pool',      aspectRatio: "16/7" },
 ];
 
 const mainContainerStyle = {
@@ -24,6 +24,7 @@ const mainContainerStyle = {
     margin: "0 auto",
     marginLeft: "auto",
     marginRight: "auto",
+    fontSize:"1.1rem"
 }
 
 export default function Book() {
@@ -31,7 +32,7 @@ export default function Book() {
         <main>
             <div style={mainContainerStyle}>
                 <Carousel
-                    style={{marginTop:"75px"}}
+                    style={{marginTop:"3.5rem"}}
                     images={images} 
                     options={{rounded: false}} 
                 />
@@ -46,9 +47,9 @@ export default function Book() {
 
                     <MangoBooking />
 
-                    <div>
+                    <div style={{marginLeft: "1rem"}}>
                         Any questions? Please don't hesitate to contact us
-                        <div style={{display:"flex", flexDirection:"row"}}>
+                        <div style={{display:"flex", flexDirection:"row", alignItems: "center"}}>
                             <WhatsAppButton />
                             <EmailButton />
                         </div>
