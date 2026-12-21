@@ -60,22 +60,25 @@ export default function BookingPolicy() {
 
             <div className={styles.policyHeader}>
                 <SectionExpandButton 
-                    open={open["goodToKnow"]}
-                    onClick={() => handleExpand("goodToKnow")}
+                    open={open["whatToExpect"]}
+                    onClick={() => handleExpand("whatToExpect")}
                 />
                 <h3 className={styles.policyHeaderTitle}>
-                    Good to know
+                    What To Expect
                 </h3>
             </div>
 
-            <div className={`${styles.policyBodyWrapper} ${open["goodToKnow"] ? styles.expanded : ""}`}>
+            <div className={`${styles.policyBodyWrapper} ${open["whatToExpect"] ? styles.expanded : ""}`}>
                 <div className={styles.policyBody}>
                     • <strong>Location:</strong> We are about <strong>30 minutes north of Ubud</strong> in a traditional village.<br />
-                    • <strong>AC:</strong> As we are at a higher elevation, <strong>we do not need air conditioning</strong> and instead rely on
-                    natural ventilation and fans.<br />
+                    • <strong>AC:</strong> Thanks to our highland elevation, evenings stay naturally cool. The villas are designed for open airflow and ceiling fans instead of AC.<br />
                     • <strong>Meals:</strong> We are <strong>100% vegan</strong> and all our dishes are plant-based.<br />
                     • <strong>Local wildlife:</strong> We are <strong>sometimes visited by cicadas</strong>. They're about the size of your thumb but they
-                    screech at impressively high volume. Guests should be prepared to hear them a few hours per day.
+                    screech at impressively high volume. Guests should be prepared to hear them a few hours per day. <br />
+                    • <strong>Menu:</strong> Our menu evolves with the seasons and nearly all our products are locally sourced. We are building a food garden, which provides jackfruit, durian, passion fruit,
+                                        chaya (the miracle spinach tree) amongst other treasures<br />
+                    • <strong>Fluffly friends:</strong> The largest and furriest creatures you're likely to encounter are our
+                            four Bali kittens - all foundlings who found their way into our hearts<br />
                 </div>
             </div>
 

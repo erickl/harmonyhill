@@ -31,7 +31,7 @@ export default function Home() {
                 {/* <LeafDivider /> */}
                 {/* <LazySection><Availability /></LazySection> */}
                 {/* <LazySection><LeafDivider /></LazySection> */}
-                <GoodToKnow />
+                {/* <GoodToKnow /> */}
                 <Faq />
                 <FloatingButtons />
             </main>
