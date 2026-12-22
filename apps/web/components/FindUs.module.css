@@ -1,6 +1,14 @@
 .findUsTitle {
     text-align: start;
-    line-height: 4rem;
+    font-size: clamp(2rem, 3.2vw, 3rem);
+    line-height: 1.2;
+    text-wrap: balance;
+}
+
+.mapWrapper {
+    position: relative;
+    width: 100%;
+    height: 500px;
 }
 
 .line {
@@ -33,6 +41,11 @@
 
     .findUsTitle {
         text-align: center;
+        font-size: clamp(1.6rem, 8vw, 2.5rem);
+    }
+
+    .mapWrapper {
+        height: auto;
     }
 
     .mobileOnly { display: block; }
@@ -40,15 +53,22 @@
 }
 
 .sectionBody {
+    flex: 0 0 40%;
     margin: 2rem;
     display: flex;
     flex-direction: column;
     gap:2rem;
 }
 
+@media (max-width: 1000px) {
+    .sectionBody {
+        flex: none;
+    }
+}
+
 .bodyText {
-    margin-left: auto;
-    margin-right: auto;
+    margin-left: 0;
+    margin-right: 0;
 }
 
 .mapsButton {

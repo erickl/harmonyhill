@@ -4,7 +4,7 @@ import Image from "next/image";
 export default function FindUs({}) {
     return (
         <section className={styles.findUsSection}>
-            <div style={{ position: 'relative', width: '100%', height: '500px' }}>
+            <div className={styles.mapWrapper}>
                 <Image 
                     src="/images/find-us-map.png"
                     className={styles.desktopOnly}
