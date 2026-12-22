@@ -82,8 +82,19 @@
 
 
 @media (max-width: 1000px) {
+    /* let the title and body text become direct flex items of the section,
+       so the title can be moved above the map */
     .sectionBody {
-        flex: none;
+        display: contents;
+    }
+
+    .findUsTitle {
+        order: -1;
+        margin: 2rem 2rem 1rem;
+    }
+
+    .bodyText {
+        padding: 1rem 2rem 2rem;
     }
 }
 
