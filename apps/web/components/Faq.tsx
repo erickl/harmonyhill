@@ -1,22 +1,48 @@
+'use client';
+
+import { useState } from "react";
 import Link from 'next/link';
 import styles from "./Faq.module.css";
+import SectionExpandButton from "./SectionExpandButton";
 
 export default function Faq() {
+    const [open, setOpen] = useState<Record<string, boolean>>({});
+
+    const handleExpand = (sectionName : string) => {
+        const isOpen = open[sectionName] === true;
+        setOpen({...open, [sectionName] : !isOpen});
+    }
+
     return (
         <section id="faq" className={styles.sectionBackground} itemScope itemType="https://schema.org/FAQPage">
 
             <h2 className="section-title">Common Questions</h2>
      
-            <details className={styles.faqItem} itemScope itemProp="mainEntity" itemType="https://schema.org/Question">
-                <summary itemProp="name">How far is Harmony Hill from central Ubud?</summary>
+            <div className={styles.faqItem} itemScope itemProp="mainEntity" itemType="https://schema.org/Question">
+                <div className={styles.faqHeader}>
+                    <SectionExpandButton
+                        open={open["distance"]}
+                        onClick={() => handleExpand("distance")}
+                    />
+                    <h3 className={styles.faqQuestion} itemProp="name" onClick={() => handleExpand("distance")}>How far is Harmony Hill from central Ubud?</h3>
+                </div>
+                <div className={`${styles.faqAnswerWrapper} ${open["distance"] ? styles.expanded : ""}`}>
                 <div className={styles.faqAnswer} itemScope itemProp="acceptedAnswer" itemType="https://schema.org/Answer">
                     <p itemProp="text">We are located in the peaceful Tampaksiring region, about a 30-minute drive
                         from the center of Ubud.</p>
                 </div>
-            </details>
+                </div>
+            </div>
 
-            <details className={styles.faqItem} itemScope itemProp="mainEntity" itemType="https://schema.org/Question">
-                <summary itemProp="name">Is breakfast included in the stay?</summary>
+            <div className={styles.faqItem} itemScope itemProp="mainEntity" itemType="https://schema.org/Question">
+                <div className={styles.faqHeader}>
+                    <SectionExpandButton
+                        open={open["breakfast"]}
+                        onClick={() => handleExpand("breakfast")}
+                    />
+                    <h3 className={styles.faqQuestion} itemProp="name" onClick={() => handleExpand("breakfast")}>Is breakfast included in the stay?</h3>
+                </div>
+                <div className={`${styles.faqAnswerWrapper} ${open["breakfast"] ? styles.expanded : ""}`}>
                 <div className={styles.faqAnswer} itemScope itemProp="acceptedAnswer" itemType="https://schema.org/Answer">
                     <p itemProp="text">Yes, a nourishing homecooked breakfast is included with your stay. We offer savoury
                         options like avocado toast with scrambled tofu and sweet delights like waffles and chia pudding. We
@@ -24,10 +50,18 @@ export default function Faq() {
                         at our <u><Link href="https://www.canva.com/design/DAGZCJNzgeA/L9Tz7Y8pdyin1PZQ9KeN7Q/view?utm_content=DAGZCJNzgeA&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h99deea3dde" target="_blank" className="white-link">menu</Link></u>.
                     </p>
                 </div>
-            </details>
+                </div>
+            </div>
 
-            <details className={styles.faqItem} itemScope itemProp="mainEntity" itemType="https://schema.org/Question">
-                <summary itemProp="name">Can you assist with transport?</summary>
+            <div className={styles.faqItem} itemScope itemProp="mainEntity" itemType="https://schema.org/Question">
+                <div className={styles.faqHeader}>
+                    <SectionExpandButton
+                        open={open["transport"]}
+                        onClick={() => handleExpand("transport")}
+                    />
+                    <h3 className={styles.faqQuestion} itemProp="name" onClick={() => handleExpand("transport")}>Can you assist with transport?</h3>
+                </div>
+                <div className={`${styles.faqAnswerWrapper} ${open["transport"] ? styles.expanded : ""}`}>
                 <div className={styles.faqAnswer} itemScope itemProp="acceptedAnswer" itemType="https://schema.org/Answer">
                     <p itemProp="text">Absolutely. We can arrange a private driver from our village to meet you at the
                         airport, harbour or anywhere else you need.
@@ -35,10 +69,18 @@ export default function Faq() {
                             className="white-link">email</Link></u> or <u><Link className="white-link"
                                 href="https://wa.me/message/TVA3I5GFI5VLO1">WhatsApp</Link></u> to coordinate.</p>
                 </div>
-            </details>
+                </div>
+            </div>
 
-            <details className={styles.faqItem} itemScope itemProp="mainEntity" itemType="https://schema.org/Question">
-                <summary itemProp="name">Is your villa child friendly?</summary>
+            <div className={styles.faqItem} itemScope itemProp="mainEntity" itemType="https://schema.org/Question">
+                <div className={styles.faqHeader}>
+                    <SectionExpandButton
+                        open={open["children"]}
+                        onClick={() => handleExpand("children")}
+                    />
+                    <h3 className={styles.faqQuestion} itemProp="name" onClick={() => handleExpand("children")}>Is your villa child friendly?</h3>
+                </div>
+                <div className={`${styles.faqAnswerWrapper} ${open["children"] ? styles.expanded : ""}`}>
                 <div className={styles.faqAnswer} itemScope itemProp="acceptedAnswer" itemType="https://schema.org/Answer">
                     <p itemProp="text">
                         Yes we absolutely love to welcome children 🙂 I would say about half our guests are families with children,
@@ -57,7 +99,8 @@ export default function Faq() {
                         We are happy to offer a childminding service (IDR 50K/hour).
                     </p>
                 </div>
-            </details>
+                </div>
+            </div>
         </section>
     )
 }

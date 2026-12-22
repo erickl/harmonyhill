@@ -18,13 +18,42 @@
     align-items: flex-start; 
 }
 
-.faqItem summary {
-    font-size: 1.5em;
-}
-
 .faqAnswer {
     text-align: left;
     display: block;
     margin-right: auto;
     width: 83.333333%;
+    padding-left: 1.5rem;
+    overflow: hidden;
+    min-height: 0;
+}
+
+.faqHeader {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-top: 1rem;
+}
+
+.faqQuestion {
+    font-size: 1.5em;
+    font-weight: normal;
+    text-align: start;
+    padding-left: 1rem;
+    margin-top: 0;
+    margin-bottom: 0;
+    cursor: pointer;
+}
+
+.faqAnswerWrapper {
+    width: 100%;
+    display: grid;
+    grid-template-rows: 0fr;
+    opacity: 0;
+    transition: grid-template-rows 0.3s ease, opacity 0.3s ease;
+}
+
+.faqAnswerWrapper.expanded {
+    grid-template-rows: 1fr;
+    opacity: 1;
 }
