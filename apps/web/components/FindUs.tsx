@@ -12,11 +12,11 @@ export default function FindUs({}) {
                     fill
                     style={{ 
                         objectFit: 'contain',
-                        objectPosition: '40% 20%'
+                        objectPosition: 'center'
                     }}
                 />
                 <Image
-                    src="/images/find-us-map-mobile.png"
+                    src="/images/find-us-map.png"
                     className={styles.mobileOnly}
                     alt="find us here"
                     width={0}
@@ -25,7 +25,7 @@ export default function FindUs({}) {
                     style={{
                         // overwriting the width/height props
                         width: '100%',
-                        height: '760px',
+                        height: 'auto',
                         objectFit: 'contain',
                         objectPosition: '70% 20%'
                     }}
@@ -37,24 +37,42 @@ export default function FindUs({}) {
                 </h2>
 
                 <div className={styles.bodyText}>
-                    5 min - Tirta Empul Water Temple
+                    <div className={styles.travelTimes}>
+                        <span>
+                            5 min - Tirta Empul Water Temple
+                            <br/>
+                        </span>
+
+                        <hr className={styles.line}/>
+                        <span>
+                            8 min - Gunung Kawi, an 11th century temple
+                            <br />
+                        </span>
+                        
+                        <hr className={styles.line}/>
+                        <span>
+                            30 min - Ubud Palace
+                            <br/>
+                        </span>
+                        
+                        <hr className={styles.line}/>
+                        <span>
+                            30 min - Kintamani with gorgeous volcano views
+                            <br/>
+                        </span>
+                        
+                        <hr className={styles.line}/>
+                        <span>
+                            40 min - Lake Batur
+                            <br/>
+                        </span>
+
+                        <hr className={styles.line}/>
+                        <span>
+                            Note: Travel times may vary with Bali traffic
+                        </span>
+                    </div>
                     <br/>
-                    <hr className={styles.line}/>
-                    
-                    8 min - Gunung Kawi, an 11th century temple complex
-                    <br/>
-                    <hr className={styles.line}/>
-                    30 min - Ubud Palace
-                    <br/>
-                    <hr className={styles.line}/>
-                    30 min - Kintamani with gorgeous volcano views
-                    <br/>
-                    <hr className={styles.line}/>
-                    40 min - Lake Batur
-                    <br/>
-                    <hr className={styles.line}/>
-                    Note: Travel times may vary with Bali traffic :)
-                    <br/><br/>
                     
                     <a 
                         href="https://maps.app.goo.gl/CQWqgPz2JoxfKxji8" 

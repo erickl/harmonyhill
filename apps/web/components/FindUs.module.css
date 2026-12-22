@@ -8,7 +8,7 @@
 .mapWrapper {
     position: relative;
     width: 100%;
-    height: 500px;
+    height: 600px;
 }
 
 .line {
@@ -29,6 +29,24 @@
     padding: 2rem;
 }
 
+.sectionBody {
+    flex: 0 0 40%;
+    margin: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap:2rem;
+}
+
+.travelTimes {
+    display: flex;
+    flex-direction: column;
+    gap: 0rem;
+}
+
+.travelTimes hr {
+    margin: 1rem 0;
+}
+
 .mobileOnly { display: none; }
 .desktopOnly { display: block; }
 
@@ -37,6 +55,15 @@
     .findUsSection {
         flex-direction: column;
         padding: 0.3rem;
+    }
+
+    .travelTimes hr {
+        margin: 0.5rem 0;
+    }
+
+    .sectionBody {
+        flex: 0 0 100%;
+        gap: 1rem;
     }
 
     .findUsTitle {
@@ -52,13 +79,7 @@
     .desktopOnly { display: none; }
 }
 
-.sectionBody {
-    flex: 0 0 40%;
-    margin: 2rem;
-    display: flex;
-    flex-direction: column;
-    gap:2rem;
-}
+
 
 @media (max-width: 1000px) {
     .sectionBody {
