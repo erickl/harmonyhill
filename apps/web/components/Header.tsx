@@ -8,6 +8,7 @@ import styles from './Header.module.css';
 export default function Header() {
     const [isOpen, setIsOpen] = useState(false);
     const [scrolled, setScrolled] = useState(false);
+    const [hidden, setHidden] = useState(false);
 
     const pathname = usePathname();
 
@@ -17,9 +18,25 @@ export default function Header() {
 
     useEffect(() => {
         setScrolled(pathname === '/');
-        
-        const handleScroll = () => {           
-            setScrolled(pathname === '/' && window.scrollY < 700);
+        setHidden(false);
+
+        // Clamp to the real scroll range so iOS overscroll bounce at the
+        // top/bottom isn't mistaken for a change of direction.
+        const getScrollY = () => {
+            const max = document.documentElement.scrollHeight - window.innerHeight;
+            return Math.min(Math.max(window.scrollY, 0), Math.max(max, 0));
+        };
+
+        let lastY = getScrollY();
+
+        const handleScroll = () => {
+            const y = getScrollY();
+            setScrolled(pathname === '/' && y < 700);
+
+            const delta = y - lastY;
+            if (Math.abs(delta) < 5) return; // ignore jitter
+            setHidden(delta > 0 && y > 80);
+            lastY = y;
         };
 
         window.addEventListener('scroll', handleScroll);
@@ -27,7 +44,7 @@ export default function Header() {
     }, [pathname]);
 
     return (
-        <header className={`${styles.stickyBanner} ${scrolled ? styles.scrolled : ''}`}>
+        <header className={`${styles.stickyBanner} ${scrolled ? styles.scrolled : ''} ${hidden && !isOpen ? styles.hidden : ''}`}>
             <nav className={styles.mainNav}>
                 {/* <div className={styles.bookNowHeader}><a href="/book" target="_blank" rel="noopener">Book Now</a></div> */}
                 

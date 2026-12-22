@@ -19,7 +19,7 @@
     padding-bottom: 0.7em;
     background-color: #E8E0D0;
     color:black; 
-    transition: background-color 0.3s ease; 
+    transition: background-color 0.3s ease, transform 0.3s ease;
 }
 
 .stickyBanner.scrolled {
@@ -121,6 +121,11 @@
 
     .stickyBanner {
         color: white;
+    }
+
+    /* Slide the header out of view while scrolling down */
+    .stickyBanner.hidden {
+        transform: translateY(-100%);
     }
 
     /* This class is what the JavaScript will toggle */
