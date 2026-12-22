@@ -3,7 +3,8 @@
 import styles from "./WhatAwaitsYou.module.css";
 import Image from "next/image";
 import useEmblaCarousel from 'embla-carousel-react';
-import { useCallback } from 'react';
+import { useCallback, useEffect, useState } from 'react';
+import { ChevronLeft, ChevronRight } from 'lucide-react';
 import SlidePrev2 from '@/components/SlidePrev2';
 import SlideNext2 from '@/components/SlideNext2';
 
@@ -48,6 +49,19 @@ export default function WhatAwaitsYou({ }) {
 
     const scrollPrev = useCallback(() => emblaApi?.scrollPrev(), [emblaApi]);
     const scrollNext = useCallback(() => emblaApi?.scrollNext(), [emblaApi]);
+
+    // Scroll progress (0–1) for the mobile progress bar
+    const [progress, setProgress] = useState(0);
+
+    useEffect(() => {
+        if (!emblaApi) return;
+        const update = () => setProgress(Math.max(0, Math.min(1, emblaApi.scrollProgress())));
+        update();
+        emblaApi.on('scroll', update).on('reInit', update);
+        return () => {
+            emblaApi.off('scroll', update).off('reInit', update);
+        };
+    }, [emblaApi]);
 
     return (
         <section id="stay-in" className={styles.section}>
@@ -119,6 +133,18 @@ export default function WhatAwaitsYou({ }) {
                         onClick={scrollNext}
                     />
                 </div>
+            </div>
+
+            <div className={styles.mobileNav}>
+                <div className={styles.progressTrack}>
+                    <div className={styles.progressBar} style={{ width: `${progress * 100}%` }} />
+                </div>
+                <button className={styles.arrow} onClick={scrollPrev} aria-label="Previous slide">
+                    <ChevronLeft size={26} strokeWidth={1.25} />
+                </button>
+                <button className={styles.arrow} onClick={scrollNext} aria-label="Next slide">
+                    <ChevronRight size={26} strokeWidth={1.25} />
+                </button>
             </div>
         </section>
     );

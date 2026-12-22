@@ -70,6 +70,10 @@
     left: 5rem;
 }
 
+.mobileNav {
+    display: none;
+}
+
 .bulletList {
     list-style-position: inside;
     margin-left: 0;
@@ -120,6 +124,61 @@
 @media (max-width: 999px) {
     .mobileOnly { display: block; }
     .desktopOnly { display: none; }
+
+    /* 433px = mobile image height (set inline in WhatAwaitsYou.tsx) */
+    .chapter {
+        position: relative;
+    }
+
+    /* Title overlaid on the bottom of the photo */
+    .chapterAboutHeader {
+        position: absolute;
+        top: 433px;
+        left: 0;
+        right: 0;
+        transform: translateY(-100%);
+        margin: 0;
+        padding: 2rem 1rem 1rem;
+        color: white;
+        font-size: 1.5rem;
+        font-weight: bold;
+        background: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent);
+    }
+
+    /* Mobile uses the nav row below the text instead */
+    .navigators {
+        display: none;
+    }
+
+    /* Progress bar on the left, arrows in the right corner */
+    .mobileNav {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        margin-top: 1.5rem;
+    }
+
+    .progressTrack {
+        flex: 1;
+        height: 2px;
+        margin-right: 1rem;
+        background: rgba(0, 0, 0, 0.15);
+    }
+
+    .progressBar {
+        height: 100%;
+        background: currentColor;
+        transition: width 0.2s ease-out;
+    }
+
+    .arrow {
+        display: flex;
+        padding: 0.25rem;
+        border: none;
+        background: none;
+        color: inherit;
+        cursor: pointer;
+    }
 
     .chapterText {
         max-height: 10rem;
