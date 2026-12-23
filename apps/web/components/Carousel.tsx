@@ -49,20 +49,23 @@ export default function Carousel({ style, images, options }: Deck) {
                 {/* 2. Container (The long strip of images) */}
                 <div className={styles.emblaContainer}>
                     {images.map((img, index) => {
-                        if (options?.aspectRatio) {
-                            img.aspectRatio = options.aspectRatio;
-                        }
-                        img.options = {
-                            ...img.options,
-                            index: index,
-                            rounded: options?.rounded ?? true
+                        // Build a new object instead of mutating the shared props
+                        const slideImg = {
+                            ...img,
+                            aspectRatio: options?.aspectRatio ?? img.aspectRatio,
+                            options: {
+                                ...img.options,
+                                index: index,
+                                rounded: img.options?.rounded ?? options?.rounded ?? true,
+                                captionPosition: img.options?.captionPosition ?? options?.captionPosition
+                            }
                         };
 
                         return (
                             <div className={styles.emblaSlide} key={index}>
                                 {slidesInView.includes(index) ? (
-                                    <HHImage 
-                                        {...img} 
+                                    <HHImage
+                                        {...slideImg}
                                     />
                                 ) : (
                                     <div 

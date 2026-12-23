@@ -4,6 +4,8 @@
 }
 
 .expTabs {
+    position: relative;
+    padding-bottom: 6px;
     display: flex;
     flex-direction: row;
     justify-content: space-evenly;
@@ -19,11 +21,17 @@
 .expTab.selected {
     color: black;
     font-size: 1.2rem;
-    border-bottom: 10px solid #ccc;
+}
+
+.indicator {
+    position: absolute;
+    bottom: 0;
+    height: 3px;
+    background: black;
+    transition: left 0.3s ease, width 0.3s ease;
 }
 
 .tabContent {
-    display: flex;
     background-size: cover;
 }
 

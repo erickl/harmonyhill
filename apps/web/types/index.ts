@@ -10,6 +10,8 @@ export interface ImageProps extends React.HTMLAttributes<HTMLDivElement> {
         // index useful if Image part of carousel slide, i.e if index == 0, might only preload first image
         index?: number; 
         rounded?: boolean;
+        // where to show the description: inside the image frame (default) or below it
+        captionPosition?: 'overlay' | 'below';
     }
 }
 
@@ -18,5 +20,6 @@ export interface Deck extends React.HTMLAttributes<HTMLDivElement> {
     options?: {
         rounded?: boolean,
         aspectRatio?: string,
+        captionPosition?: 'overlay' | 'below',
     };
 }

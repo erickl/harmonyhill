@@ -9,7 +9,7 @@ export default function ResponsiveGallery({ style, images, options }: Deck) {
         <div>
             <div className={styles.hideOnBigScreens}>
                 <LazySection>
-                    <Carousel images={images} />
+                    <Carousel images={images} options={options} />
                 </LazySection>
             </div>
 
@@ -18,6 +18,12 @@ export default function ResponsiveGallery({ style, images, options }: Deck) {
                     return <HHImage
                         key={`image-${index}`}
                         {...image}
+                        aspectRatio={options?.aspectRatio ?? image.aspectRatio}
+                        options={{
+                            ...image.options,
+                            rounded: image.options?.rounded ?? options?.rounded ?? true,
+                            captionPosition: image.options?.captionPosition ?? options?.captionPosition
+                        }}
                     />
                 })}
             </div>

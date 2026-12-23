@@ -23,6 +23,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
         lastModified: new Date(),
         changeFrequency: 'monthly',
         priority: 0.8,
+    },{
+        url: `${baseUrl}/experiences`,
+        lastModified: new Date(),
+        changeFrequency: 'monthly',
+        priority: 0.8,
     }]
     // Add your other pages here (Gallery, FAQ, etc.)
 }
