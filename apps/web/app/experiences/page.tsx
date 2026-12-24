@@ -10,7 +10,8 @@ export const metadata = {
 
 export default function Experiences() {
     return (
-        <main>
+        // Offset for the fixed header, so it doesn't cover the title
+        <main style={{paddingTop: "2.8rem"}}>
             <CuratedExperiences />
             <FloatingButtons />
         </main>

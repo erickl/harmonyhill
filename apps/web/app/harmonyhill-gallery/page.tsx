@@ -41,7 +41,8 @@ const images = [
 
 export default function HarmonyHillGallery() {
     return (
-        <main>
+        // Offset for the fixed header, so it doesn't cover the title
+        <main style={{paddingTop: "3rem"}}>
             <Gallery title={"Harmony Hill Gallery"} images={images} />
             <FloatingButtons />
         </main>
