@@ -1,6 +1,8 @@
 export interface ImageProps extends React.HTMLAttributes<HTMLDivElement> {
     src: string;
     alt?: string;
+    // optional heading shown above the description
+    title?: string;
     description?: string;
     width?: number;
     height?: number;

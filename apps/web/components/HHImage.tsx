@@ -11,6 +11,7 @@ export default function HHImage({ src, ...props }: ImageProps) {
         imgStyle += ` ${styles.rounding}`;
     }
 
+    const hasCaption = Boolean(props.title || props.description);
     const captionBelow = props.options?.captionPosition === 'below';
 
     return (
@@ -27,16 +28,18 @@ export default function HHImage({ src, ...props }: ImageProps) {
                     // Pre load only the first picture, if this image is in a carousel
                     // priority={props.options?.index === 0}
                 />
-                {props.description && !captionBelow && (
+                {hasCaption && !captionBelow && (
                     <div className={styles.caption}>
                         <span>
+                            {props.title && <strong className={styles.title}>{props.title}</strong>}
                             {props.description}
                         </span>
                     </div>
                 )}
             </div>
-            {props.description && captionBelow && (
+            {hasCaption && captionBelow && (
                 <p className={styles.captionBelow}>
+                    {props.title && <strong className={styles.title}>{props.title}</strong>}
                     {props.description}
                 </p>
             )}
