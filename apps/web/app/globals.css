@@ -98,6 +98,11 @@ ready-paradise {
     text-align: center;
 }
 
+/* Scales down on narrow screens so titles stay on one line */
+h2.section-title {
+    font-size: min(3em, 8vw);
+}
+
 #availability {
     text-align: center;
 }

@@ -12,6 +12,7 @@ import WhatAwaitsYou from "@/components/WhatAwaitsYou";
 import Faq from "@/components/Faq";
 import LeafDivider from "@/components/LeafDivider";
 import FloatingButtons from "@/components/FloatingButtons";
+import Moments from "@/components/Moments";
 
 export default function Home() {
     return (
@@ -23,6 +24,7 @@ export default function Home() {
                 <WhatAwaitsYou />
                 {/* <NaturesKitchen /> */}
                 {/* <StayIn /> */}
+                <Moments />
                 <Explore />
                 
                 <FindUs />
