@@ -9,6 +9,6 @@ export default function robots(): MetadataRoute.Robots {
                 '/thankyou',
             ],
         },
-        sitemap: 'https://harmonyhillbali.com/sitemap.xml',
+        sitemap: 'https://www.harmonyhillbali.com/sitemap.xml',
     }
 }

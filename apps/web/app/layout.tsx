@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     title: "Harmony Hill - Plant-Based Boutique Hotel & Villas in Bali",
     description: "Vegan boutique hotel & villas north of Ubud: jungle views, infinity pool, private chef & nearby waterfall. Book now!",
     
-    metadataBase: new URL('https://harmonyhillbali.com'),
+    metadataBase: new URL('https://www.harmonyhillbali.com'),
     alternates: {
         canonical: '/',
     },

@@ -1,6 +1,6 @@
 // Invisible schema.org data (JSON-LD) that describes the hotel to search engines and LLMs.
 // Keep it in sync with what the site says, and with our Google Business listing.
-const baseUrl = 'https://harmonyhillbali.com';
+const baseUrl = 'https://www.harmonyhillbali.com';
 
 const amenity = (name: string, description?: string) => ({
     '@type': 'LocationFeatureSpecification',
