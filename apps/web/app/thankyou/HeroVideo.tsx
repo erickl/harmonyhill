@@ -42,14 +42,18 @@ export default function HeroVideo() {
                     className={styles.logo}
                 />
 
-                <h1 className={styles.thankYouNote}>
-                    Thank you for choosing Harmony Hill. Our team will be in touch with you shortly to
+                <h1 className={styles.thankYouTitle}>
+                    Thank you for choosing Harmony Hill. 
+                </h1>  
+
+                <span className={styles.thankYouNote}>
+                    Our team will be in touch with you shortly to
                     coordinate payment and finalize your reservation. For any questions or requests,
                     please contact us via
                     {" "}<Link href="mailto:harmonyhillbali@gmail.com" target="_blank">email</Link>{" "}
                     or {" "}<Link href="https://wa.me/message/TVA3I5GFI5VLO1" target="_blank">WhatsApp</Link>.
                     We can’t wait to welcome you!
-                </h1>
+                </span>
             </div>
         </div>
     );

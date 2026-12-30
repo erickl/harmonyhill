@@ -76,9 +76,9 @@ export default function HeroVideo() {
                     Nourished <br/> By Nature
                 </h1>
 
-                <h3 className={styles.slogan3}>
+                <span className={styles.slogan3}>
                     Two distinct private sanctuaries <br /> in the heart of Bali 
-                </h3>
+                </span>
 
                 <div className={styles.heroButtons}>
                     <Link href="/#our-villas">

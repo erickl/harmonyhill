@@ -65,7 +65,7 @@ const faqList: { id: string; question: string; answer: ReactNode }[] = [{
         ),
     }, {
         id: "dietary-restrictions",
-        question: "Do you accommodate dietary restrictions, such as gluten-free, halal, pure veg or allum-free?",
+        question: "Do you accommodate dietary restrictions, such as gluten-free, halal, pure veg or allium-free?",
         answer: (
             <>
                 Yes! Because we cook everything from scratch, we are happy to customize dishes for you. 

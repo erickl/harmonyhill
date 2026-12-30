@@ -58,9 +58,9 @@ export default function CuratedExperiences({}) {
 
     return (
         <div className={styles.main}>
-            <h2 className="section-title">
+            <h1 className="section-title">
                 Curated Experiences
-            </h2>
+            </h1>
 
             {/* Hori=izontal tab navbar */}
             <div className={styles.expTabs}>

@@ -7,10 +7,10 @@ export default function AboutUs() {
             <div className={styles.aboutUsBody}>
                 <div className={styles.textBody}>
                     <hr className={styles.divider} />
-                    <h3 className={styles.aboutTitle}>
+                    <h2 className={styles.aboutTitle}>
                         Where the jungle takes over,
                         and the rest of the world fades out
-                    </h3>
+                    </h2>
                     <hr className={styles.divider} />
 
                     <div className={styles.desktopOnly}>

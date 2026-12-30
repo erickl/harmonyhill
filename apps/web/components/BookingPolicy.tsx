@@ -21,9 +21,9 @@ export default function BookingPolicy() {
                     onClick={() => handleExpand("paymentTerms")}
                 />
                
-                <h3 className={styles.policyHeaderTitle}>
+                <h2 className={styles.policyHeaderTitle}>
                     Booking & Payment Terms
-                </h3>
+                </h2>
             </div>
 
             <div className={`${styles.policyBodyWrapper} ${open["paymentTerms"] ? styles.expanded : ""}`}>
@@ -45,9 +45,9 @@ export default function BookingPolicy() {
                     open={open["cancellationPolicy"]}
                     onClick={() => handleExpand("cancellationPolicy")}
                 />
-                <h3 className={styles.policyHeaderTitle}>
+                <h2 className={styles.policyHeaderTitle}>
                     Cancellation Policy
-                </h3>
+                </h2>
             </div>
             
             <div className={`${styles.policyBodyWrapper} ${open["cancellationPolicy"] ? styles.expanded : ""}`}>
@@ -63,9 +63,9 @@ export default function BookingPolicy() {
                     open={open["whatToExpect"]}
                     onClick={() => handleExpand("whatToExpect")}
                 />
-                <h3 className={styles.policyHeaderTitle}>
+                <h2 className={styles.policyHeaderTitle}>
                     What To Expect
-                </h3>
+                </h2>
             </div>
 
             <div className={`${styles.policyBodyWrapper} ${open["whatToExpect"] ? styles.expanded : ""}`}>

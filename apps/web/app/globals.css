@@ -99,8 +99,16 @@ ready-paradise {
 }
 
 /* Scales down on narrow screens so titles stay on one line */
+h1.section-title,
 h2.section-title {
     font-size: min(3em, 8vw);
+}
+
+/* Same look as the h2 titles */
+h1.section-title {
+    font-weight: normal;
+    margin: 0;
+    padding: 10px 0;
 }
 
 #availability {

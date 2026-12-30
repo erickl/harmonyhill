@@ -42,6 +42,17 @@ export default function Carousel({ style, images, options }: Deck) {
         emblaApi.on('init', updateSlidesInView)
     }, [emblaApi, updateSlidesInView]);
 
+    const arrows = (
+        <>
+            <SlidePrev 
+                onClick={scrollPrev}
+            />
+            <SlideNext 
+                onClick={scrollNext}
+            />
+        </>
+    );
+
     return (
         <div className={styles.embla} style={style} id="villa-carousel">
             {/* 1. Viewport (The "Window") */}
@@ -78,13 +89,15 @@ export default function Carousel({ style, images, options }: Deck) {
                 </div>
             </div>
 
-            {/* 3. Navigation Buttons */}
-            <SlidePrev 
-                onClick={scrollPrev}
-            />
-            <SlideNext 
-                onClick={scrollNext}
-            />
+            {/* 3. Navigation Buttons. With captions below, center them on the image instead of the whole slide */}
+            {options?.captionPosition === 'below' ? (
+                <div
+                    className={styles.arrowsOnImage}
+                    style={{ aspectRatio: options.aspectRatio ?? images[0]?.aspectRatio ?? "16/9" }}
+                >
+                    {arrows}
+                </div>
+            ) : arrows}
         </div>
     );
 }

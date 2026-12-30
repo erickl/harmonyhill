@@ -29,6 +29,19 @@
     gap: 1rem;
 }
 
+/* Covers only the image, and lets swipes through to the slides */
+.arrowsOnImage {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    pointer-events: none;
+}
+
+.arrowsOnImage button {
+    pointer-events: auto;
+}
+
 /* Button Styling */
 .emblaButton {
     position: absolute;
