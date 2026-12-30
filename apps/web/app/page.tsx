@@ -13,6 +13,7 @@ import Faq from "@/components/Faq";
 import LeafDivider from "@/components/LeafDivider";
 import FloatingButtons from "@/components/FloatingButtons";
 import Moments from "@/components/Moments";
+import WhatTheySay from "@/components/WhatTheySay";
 import HotelStructuredData from "@/components/HotelStructuredData";
 
 export default function Home() {
@@ -28,6 +29,7 @@ export default function Home() {
                 {/* <StayIn /> */}
                 <Moments />
                 <Explore />
+                <WhatTheySay />
                 
                 <FindUs />
                 {/* <ReadyForParadise /> */}
