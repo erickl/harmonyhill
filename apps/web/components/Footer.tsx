@@ -13,7 +13,7 @@ export default function Footer() {
                 <h2 className="section-title">Contact Us</h2>
                 <div className="contact-us-text col-md-8">
                     <p><b>
-                        For direct bookings, questions, suggestions or to discuss partnerships, please contact us on
+                        For questions, suggestions or to discuss partnerships, please contact us on
                         {" "}<Link href={EXT_LINKS.WA_REF}>WhatsApp</Link>{" "} or
                         {" "}<Link href={EXT_LINKS.EMAIL_REF} target="_blank">harmonyhillbali@gmail.com</Link>{" "}
                         or reach out on social media.
