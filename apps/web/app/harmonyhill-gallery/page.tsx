@@ -3,6 +3,7 @@ import FloatingButtons from "@/components/FloatingButtons";
 
 export const metadata = {
     title: 'Harmony Hill Gallery | Harmony Hill Bali',
+    description: 'See our three-bedroom villa for up to 6 guests, with a private infinity pool, private chef and jungle valley views north of Ubud, Bali.',
     alternates: {
         canonical: '/harmonyhill-gallery',
     },

@@ -3,6 +3,7 @@ import FloatingButtons from "@/components/FloatingButtons";
 
 export const metadata = {
     title: 'The Jungle Nook Gallery | Harmony Hill Bali',
+    description: 'See The Jungle Nook, a one-bedroom cottage for two with a copper bathtub, private deck and jungle valley views north of Ubud, Bali.',
     alternates: {
         canonical: '/junglenook-gallery',
     },

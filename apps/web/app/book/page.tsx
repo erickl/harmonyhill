@@ -6,6 +6,7 @@ import EmailButton from "@/components/EmailButton";
 
 export const metadata = {
     title: 'Book Your Stay | Harmony Hill Bali',
+    description: 'Check availability and book your stay at Harmony Hill, a vegan boutique hotel north of Ubud, Bali. Homecooked plant-based breakfast included.',
     alternates: {
         canonical: '/book',
     },
