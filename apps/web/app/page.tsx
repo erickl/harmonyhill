@@ -13,10 +13,12 @@ import Faq from "@/components/Faq";
 import LeafDivider from "@/components/LeafDivider";
 import FloatingButtons from "@/components/FloatingButtons";
 import Moments from "@/components/Moments";
+import HotelStructuredData from "@/components/HotelStructuredData";
 
 export default function Home() {
     return (
         <div className={styles.page}>
+            <HotelStructuredData />
             <main className={styles.main}>
                 <HeroVideo />
                 <AboutUs />
