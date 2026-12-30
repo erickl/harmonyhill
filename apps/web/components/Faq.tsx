@@ -51,7 +51,7 @@ const faqList: { id: string; question: string; answer: ReactNode }[] = [{
                 including little ones. There’s lots of fun activities to do around.
                 There’s just a few things to consider:
                 <br />•⁠  ⁠Our villa is on a slope so the deck overlooks the pool below. You can see the railing
-                {" "}<Link href="https://harmonyhillbali.com/harmonyhill-gallery.html " target="_blank" className="white-link">here</Link>:
+                {" "}<Link href="/harmonyhill-gallery" target="_blank" className="white-link">here</Link>:
                 <br />•⁠  ⁠⁠The pool is not fenced off
                 <br />•⁠  ⁠Our garden flows seamlessly into the valley and surrounding nature. That means native Bali wildlife
                 can sometimes visit our garden as well. We have only seen one snake in the year that we have been open and
