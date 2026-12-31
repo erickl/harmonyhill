@@ -60,7 +60,48 @@ const reviews = [{
     name: "Novita",
     source: "Google",
     link: "https://maps.app.goo.gl/4LzmNcYsomcHsfkL7",
+}, {
+    text: "This was such a magical & unforgettable experience. The view from the deck is incredible to wake up to each morning. The food was divine. The staff were so sweet & helpful & friendly",
+    name: "Briana",
+    source: "Google",
+    link: "https://maps.app.goo.gl/m3uDQVXu5v1Yb8tXA",
+}, {
+    text: "If you are looking for the perfect nature immersion in Bali, look no further than Harmony Hill and The Jungle Nook …. Most notable is the food. For all foodies this place is perfection on a plate. Every dish is crafted delicious art. We cannot express how amazing this place is to stay and how at home we felt with this team",
+    name: "Beth",
+    source: "Google",
+    link: "https://maps.app.goo.gl/4dWNTcZVbgGZaob88",
+}, {
+    text: "I absolutely loved my stay at Harmony Hill! Everything was so beautifully designed and presented. I felt so relaxed and connected to nature. The food was delicious, the staff were happy to help with anything I needed, communication was easy and clear throughout, and the cats were super sweet. I stayed for 3 nights, and it felt a little short",
+    name: "Cat",
+    source: "Google",
+    link: "https://maps.app.goo.gl/PTjnbiVJvrzfd8Dr5",
+}, {
+    text: "An absolute gem. We felt right at home from the beginning. The place is gorgeous from the divine bath and waking up with the doors open to jungle views, like something out of a dream! The vegan food and hospitality was incredible: fresh, delicious and healthy!",
+    name: "Christina",
+    source: "Google",
+    link: "https://maps.app.goo.gl/G8T8BYz3AD9ung2w6",
+}, {
+    text: "Stayed here 5 days and wishing it was longer. Truly the best accommodation so far on Bali. Amazing view, super hospitality and great cottage",
+    name: "Tom",
+    source: "Google",
+    link: "https://maps.app.goo.gl/Ep8PK5rGeRhAcV2DA",
+}, {
+    text: "Came here for 3 nights and loved every second of it! It’s one of those places that looks great in photos but even more beautiful in person... Definitely want to come back to this little slice of heaven",
+    name: "Celine",
+    source: "Google",
+    link: "https://maps.app.goo.gl/H5iz5QqRDXbNbXU2A",
+}, {
+    text: "We had a magical time staying at the Jungle Nook. Dewa and the the whole team made us feel incredibly welcome.. The Nook is even more beautiful than in the photos - I've stayed in dozens of AirBnBs over the years and this place is exceptional. It's simultaneously peaceful and secluded, whilst still feeling like you're in the "action" of the jungle",
+    name: "Will",
+    source: "Google",
+    link: "https://maps.app.goo.gl/pFRU13naJSdEkmjz9",
+}, {
+    text: "Harmony Hill was honestly one of the highlights of my time in Bali. The space is so beautiful and peaceful — the kind of place where you instantly feel calmer the moment you arrive. What really stood out though was the people. And the food… wow. The chef is truly talented. As a vegan, I felt so looked after — some of the best vegan meals I had in Bali. I’m really grateful for my time here",
+    name: "Amélie",
+    source: "Google",
+    link: "https://maps.app.goo.gl/bqHo8u7eGPmecGRV6",
 }];
+
 
 export default function WhatTheySay() {
     return (
