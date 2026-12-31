@@ -27,7 +27,7 @@ export default function Home() {
                 <WhatAwaitsYou />
                 {/* <NaturesKitchen /> */}
                 {/* <StayIn /> */}
-                <Moments />
+                {/* <Moments /> */}
                 <Explore />
                 <WhatTheySay />
                 

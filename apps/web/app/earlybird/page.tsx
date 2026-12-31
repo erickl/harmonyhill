@@ -59,7 +59,6 @@ export default function Earlybird() {
                     <BookingPolicy />
                 </div>
             </div>
-            <script async data-form-id="cmyac97sv0001lc08365uehoo" src="https://mangobeds.com/js/widget/booking-form.js"></script>
         </main>
     );
 }
