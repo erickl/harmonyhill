@@ -91,7 +91,7 @@ const reviews = [{
     source: "Google",
     link: "https://maps.app.goo.gl/H5iz5QqRDXbNbXU2A",
 }, {
-    text: "We had a magical time staying at the Jungle Nook. Dewa and the the whole team made us feel incredibly welcome.. The Nook is even more beautiful than in the photos - I've stayed in dozens of AirBnBs over the years and this place is exceptional. It's simultaneously peaceful and secluded, whilst still feeling like you're in the "action" of the jungle",
+    text: "We had a magical time staying at the Jungle Nook. Dewa and the the whole team made us feel incredibly welcome.. The Nook is even more beautiful than in the photos - I've stayed in dozens of AirBnBs over the years and this place is exceptional. It's simultaneously peaceful and secluded, whilst still feeling like you're in the action of the jungle",
     name: "Will",
     source: "Google",
     link: "https://maps.app.goo.gl/pFRU13naJSdEkmjz9",
@@ -120,7 +120,7 @@ export default function WhatTheySay() {
                             className="green-link"
                             aria-label={`Read the review by ${review.name} on ${review.source}`}
                         >
-                            {review.source};
+                            {review.source}
                         </a>
                     </li>
                 ))}
