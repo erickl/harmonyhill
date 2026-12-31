@@ -41,7 +41,8 @@ export default function Earlybird() {
                         Book Your Stay
                     </h1>
                     <div  style={{marginLeft:"1rem", marginRight:"1rem"}}>
-                        Please enter your dates below to see availability. We cannot wait to welcome you!
+                        Please enter your dates below to see availability. We cannot wait to welcome you!<br />
+                        P.S: To book our cosy 1-bedroom cottage, The Jungle Nook, click <a href="/book">here</a>.
                     </div>
 
                     <MangoEarlybirdBooking />
